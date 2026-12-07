@@ -1,1 +1,1 @@
-# Peloton-Running-Club-Just-Be-Lekker-running-community-app.
+# Peloton-Running-Club
